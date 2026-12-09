@@ -1,6 +1,6 @@
 {
   "name": "repora",
-  "version": "0.6.8",
+  "version": "0.6.9",
   "license": "Apache-2.0",
   "module": "src/server/index.ts",
   "type": "module",
