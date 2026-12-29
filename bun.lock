@@ -11,7 +11,7 @@
         "@fontsource/space-grotesk": "^5.3.1",
         "@hono/zod-validator": "^0.9.2",
         "fontkit": "^3.1.1",
-        "hono": "^4.13.23",
+        "hono": "^5.0.6",
         "hono-rate-limiter": "^0.5.5",
         "subset-font": "^2.10.0",
         "vanilla-colorful": "^0.7.2",
@@ -99,7 +99,7 @@
 
     "harfbuzzjs": ["harfbuzzjs@1.6.3", "", {}, "sha512-R5Mfo1UUvQmZJmtScP7fBLKYKnYu82ZdtFT7WbQYeGb3Ut5PR3xfFCJ5/FjbcW5SAfb9cqCSny/KNjp+NJBx0w=="],
 
-    "hono": ["hono@4.13.23", "", {}, "sha512-OS90dj7dcsftEEWCOef8jRbnHE5lbrOq0hNRqjSyPsOnaGZvvfof1KS05hQNb4kUOCfDq1mG3PmHoX37DMnHQg=="],
+    "hono": ["hono@5.0.6", "", {}, "sha512-1mYlei4WmYX7vg/+hN1Ok4MLmC2U6quQBOG4xBfwVIuAzmfWMckdF8N7oNqRNZrsGLF7iuhMvvxt660gf/C5SQ=="],
 
     "hono-rate-limiter": ["hono-rate-limiter@0.5.5", "", { "peerDependencies": { "hono": "^4.10.8 || ^5.0.0", "unstorage": "^1.17.3" }, "optionalPeers": ["unstorage"] }, "sha512-ukmCVpYmc70QNetah5FzMoHRVEp9JvqqpONm1G1GycWdvQ4q6vl0r53S5HTkNlIcue/On/u3FY6k/0+pWwPfzA=="],
 
