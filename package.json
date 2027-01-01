@@ -15,7 +15,7 @@
   "dependencies": {
     "@fontsource/fira-code": "^5.3.1",
     "@fontsource/ibm-plex-sans": "^5.3.1",
-    "@fontsource/inter": "^5.3.2",
+    "@fontsource/inter": "^6.0.1",
     "@fontsource/space-grotesk": "^5.3.1",
     "@hono/zod-validator": "^0.9.2",
     "fontkit": "^3.1.1",
