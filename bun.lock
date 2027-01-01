@@ -6,7 +6,7 @@
       "name": "repora",
       "dependencies": {
         "@fontsource/fira-code": "^5.3.1",
-        "@fontsource/ibm-plex-sans": "^5.3.1",
+        "@fontsource/ibm-plex-sans": "^6.0.1",
         "@fontsource/inter": "^5.3.2",
         "@fontsource/space-grotesk": "^5.3.1",
         "@hono/zod-validator": "^0.9.2",
@@ -29,7 +29,7 @@
   "packages": {
     "@fontsource/fira-code": ["@fontsource/fira-code@5.3.1", "", {}, "sha512-8wNl/W7XnXCLCK7NP53+Va3MMfiyrynTX9Zqx08U3GRYmVpZgXM5lCFdFM/9cfsHJ/b8tIpSVzKnch502O7cBQ=="],
 
-    "@fontsource/ibm-plex-sans": ["@fontsource/ibm-plex-sans@5.3.1", "", {}, "sha512-hoPG0UApEs3Ih291ylTaf0nRsX8XJOC6xixDJrjyycEUtsNaEG7u4d2YSljBtxfeMtyBJYITGZXq2ssa1J4nQA=="],
+    "@fontsource/ibm-plex-sans": ["@fontsource/ibm-plex-sans@6.0.1", "", {}, "sha512-wTPzf1m8ZlElMjLSAC3MC7pG/uc08PmPVh7GOzvPD7JnzCbquYXCs+UBBN5eFHd603awNg5doO+W9ketYUh6pQ=="],
 
     "@fontsource/inter": ["@fontsource/inter@5.3.2", "", {}, "sha512-I+pXQo1WKffhFiryhbijhnUhoTYAy5WXaAXrRWe7VzMFEKUyQEnSrbNB3IogsYpw1rD0RUNm5SzrV5CCuBMQ7w=="],
 
