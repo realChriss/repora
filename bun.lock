@@ -8,7 +8,7 @@
         "@fontsource/fira-code": "^5.3.1",
         "@fontsource/ibm-plex-sans": "^5.3.1",
         "@fontsource/inter": "^5.3.2",
-        "@fontsource/space-grotesk": "^5.3.1",
+        "@fontsource/space-grotesk": "^6.0.1",
         "@hono/zod-validator": "^0.9.2",
         "fontkit": "^3.1.1",
         "hono": "^5.0.6",
@@ -33,7 +33,7 @@
 
     "@fontsource/inter": ["@fontsource/inter@5.3.2", "", {}, "sha512-I+pXQo1WKffhFiryhbijhnUhoTYAy5WXaAXrRWe7VzMFEKUyQEnSrbNB3IogsYpw1rD0RUNm5SzrV5CCuBMQ7w=="],
 
-    "@fontsource/space-grotesk": ["@fontsource/space-grotesk@5.3.1", "", {}, "sha512-z5zh+8Ik923J2wJy51NxiDVcGEV5PAkYCXKJ4PMle6m6A6p4nIYKdTcN+MWxxRvsQG25/8Cg3FzY7gn0V9Xsnw=="],
+    "@fontsource/space-grotesk": ["@fontsource/space-grotesk@6.0.1", "", {}, "sha512-wnAy4EByT3+hvfRbGhoFWUJqwiypadw+KqMK6OBS/qz+NhKRYKG5zIiEzCHrCsADFgDN9tQuk75Y9CB0Pqws1A=="],
 
     "@hono/zod-validator": ["@hono/zod-validator@0.9.2", "", { "peerDependencies": { "hono": ">=4.11.2", "zod": "^3.25.0 || ^4.0.0" } }, "sha512-ZQYspiuCcxcy3vPEIegrs+8NcSnDzdQYRzJmu/Y8rZJi0DFJX73IYCK8jXp+ulLRZ/R14LwElylyGURaQWGJaw=="],
 
